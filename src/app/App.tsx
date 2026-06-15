@@ -197,7 +197,7 @@ const translations = {
       whatsappBtn: "Book via WhatsApp",
     },
     footer: {
-      rights: "All Rights Reserved © 2024 Joudy's Studio",
+      rights: "All Rights Reserved © 2026 Joudy's Studio",
       follow: "Follow Us",
     },
     whatsapp: {
