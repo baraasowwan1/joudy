@@ -124,7 +124,7 @@ const translations = {
       whatsappBtn: "احجزي عبر واتساب",
     },
     footer: {
-      rights: "جميع الحقوق محفوظة © ٢٠٢٤ استوديو جودي",
+      rights: "جميع الحقوق محفوظة © 2026 استوديو جودي",
       follow: "تابعينا",
     },
     whatsapp: {
